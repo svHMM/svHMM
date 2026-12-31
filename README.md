@@ -3,7 +3,7 @@
 [![Development Version](https://img.shields.io/badge/developer-GitHub-orange.svg)](https://github.com/svHMM/svHMM)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**svHMM** is an R package for fast approximate Bayesian inference in **Stochastic Volatility in Mean (SVM) models with heavy-tailed distributions**, powered by **Hidden Markov Models (HMMs)**. 
+**svHMM** is an R package for fast approximate Bayesian inference in **Fast Approximate Bayesian Inference for Heavy-Tailed Stochastic Volatility-in-Mean Models**, powered by **Hidden Markov Models (HMMs)**. 
 
 By discretizing the continuous latent volatility process into a high-dimensional Markov chain, `svHMM` avoids computationally intensive MCMC algorithms, delivering extremely fast parameter estimation and volatility extraction.
 
